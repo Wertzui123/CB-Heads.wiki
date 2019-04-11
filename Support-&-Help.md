@@ -1,3 +1,3 @@
-# I like users who suggest thinks, report bugs and give me a feedback. If you found a bug, or have a suggestion you can open an issue here on github. You can use them for questions too! When you don't like this methode, you can contact me on <a href="https://discord.gg/aZTeD74">discord</a>.
-### Discord Support: https://discord.gg/aZTeD74
+<h1> I like users who suggest thinks, report bugs and give me a feedback. If you found a bug, or have a suggestion you can open an issue here on github. You can use them for questions too! When you don't like this methode, you can contact me on <a href="https://discord.gg/aZTeD74">discord</a>.</h1>
+ Discord Support: https://discord.gg/aZTeD74
 <br>Issue support: https://github.com/Wertzui123/CB-Heads/issues
