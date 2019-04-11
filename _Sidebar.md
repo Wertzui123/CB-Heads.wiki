@@ -1,6 +1,6 @@
-Pages of the Wiki:
+<b>*Pages of the Wiki:</b>
 
 -Features
--How to use the command
--Everything about the config
--Support/Help
+<br>-How to use the command
+<br>-Everything about the config
+<br>-Support/Help
