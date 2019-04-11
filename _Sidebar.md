@@ -1,4 +1,4 @@
-<b>*Pages of the Wiki:</b>
+<b>Pages of the Wiki:</b>
 
 -Features
 <br>-How to use the command
