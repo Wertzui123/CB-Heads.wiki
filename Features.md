@@ -1,4 +1,4 @@
-CB-Heads has some cool features you won't find in much other plugins. These include:
+CB-Heads has some cool features you won't find in many other plugins. These include:
 
 * A powerfull configuration file
 * The ability to block people from placing/destroying heads at locations where they cannot build
