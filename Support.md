@@ -1,0 +1,1 @@
+If you found a bug or want to request a feature, you can do so by <a href="https://github.com/Wertzui123/CB-Heads/issues/new">opening an issue</a> or contacting me on <a href="https://discord.gg/aZTeD74">discord</a>.
