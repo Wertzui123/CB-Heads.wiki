@@ -1,4 +1,3 @@
-# Features
 CB-Heads has some cool features you won't find in much other plugins. These include:
 
 * A powerfull configuration file
