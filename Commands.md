@@ -1,4 +1,3 @@
-# Commands
 ## Head
 | Description | Arguments | Permission | Aliases
 | --- | --- | --- | --- |
